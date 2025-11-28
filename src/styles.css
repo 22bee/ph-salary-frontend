@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body, #root { height: 100%; }
+body { background: white; }
+
+
+/* GCash-like accent palette */
+:root{
+--accent-blue: #0166ff; /* adjust if you prefer a slightly different shade */
+--accent-light: #e8f0ff;
+}
+
+
+.app-shell {
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 2rem;
+}
+
+
+.card {
+background: white;
+border-radius: 12px;
+box-shadow: 0 6px 24px rgba(2,6,23,0.06);
+}
+
+
+.btn-primary{
+background: var(--accent-blue);
+}
