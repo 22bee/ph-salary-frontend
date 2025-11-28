@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities;html,body,#root{height:100%}body{background:#fff}:root{--accent-blue: #0166ff;--accent-light: #e8f0ff}.app-shell{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem}.card{background:#fff;border-radius:12px;box-shadow:0 6px 24px #0206170f}.btn-primary{background:var(--accent-blue)}
